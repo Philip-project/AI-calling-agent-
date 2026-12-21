@@ -1,0 +1,5 @@
+{
+  "te": {"name": "Ramesh Goud (made up)", "loan": "personal loan", "emi_amount": "Rs 4,500", "due_date": "5 December 2026"},
+  "hi": {"name": "Suresh Kumar (made up)", "loan": "two-wheeler loan", "emi_amount": "Rs 2,800", "due_date": "3 December 2026"},
+  "en": {"name": "Anita Sharma (made up)", "loan": "consumer durable loan", "emi_amount": "Rs 3,200", "due_date": "7 December 2026"}
+}

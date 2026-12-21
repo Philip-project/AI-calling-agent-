@@ -1,0 +1,8 @@
+.env
+outcomes.jsonl
+.venv/
+__pycache__/
+cloudflared
+ngrok
+*.zip
+~$*
